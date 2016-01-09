@@ -4,6 +4,7 @@ The following are instruments available to be passed to the _chorus.init() funct
 ### Main Instruments
 * guitar
 * bass
+* piano
 
 ### Other Instruments
 * violin
