@@ -1,6 +1,6 @@
 ## Chords
 
-The following are chords types available to be searched.
+The following are chord types that are searchable in Chorus.js
 
 ### Major
 * major
