@@ -14,6 +14,7 @@ These are the default configuration settings for [_chorus.init();](https://githu
 * searchText: [String] - Search button text,
 * chorusDebug: [String] | ('none', 'console', 'alert') - Method of issuing Chorus.js alerts and messages. "none" or "console" is recommended for production environments.
 
+### Defaults
 ```
 var config = {
 searchCallback: '',
