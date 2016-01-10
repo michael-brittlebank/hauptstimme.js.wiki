@@ -67,8 +67,12 @@ Please visit the [wiki](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js)
 
 [Chords](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Chords)
 
+[Config](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Config)
+
 [Events](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~--Events)
 
 [Instruments](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Instruments)
 
 [Scales](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~--Scales)
+
+[Tones & Letters](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Tones-&-Letters)
