@@ -8,8 +8,8 @@ This function initializes Chorus.js on the page.  It can be called any number of
 
 
 #### Parameters
-* containerName - String, HTML container class or id for where to insert generated HTML. (Do not include CSS dot '.' or hash '#'.) Example: 'my-container-id'.
-* config - Object, object containing key:value pairs to replace the [default config settings](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Config).
+* containerName: [String] Required - HTML container class or id for where to insert generated HTML. (Do not include CSS dot '.' or hash '#'.) Example: 'my-container-id'.
+* config: [Object] Required - object containing key:value pairs to replace the [default config settings](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Config).
 
 ```
 var containerName = 'my-container-name',
@@ -21,6 +21,7 @@ _chorus.init(containerName, config);
 ```
 
 ### Search (All Modules)
+This function call
 ```
 _chorus.search(tones, container, callback);
 ```
@@ -45,8 +46,8 @@ _chorus.applyResults(tones, container);
 This function inserts the data from the latest Chorus search into the containers specified in the parameters
 
 #### Parameters
-* scaleResultContainer - String, HTML container class or id for where to insert scale results. (Do not include CSS dot '.' or hash '#'.) Example: 'my-container-id'.
-* chordResultContainer - String, HTML container class or id for where to insert chord results. (Do not include CSS dot '.' or hash '#'.) Example: 'my-container-id'.
+* scaleResultContainer: [String] Optional - HTML container class or id for where to insert scale results. (Do not include CSS dot '.' or hash '#'.) Example: 'my-container-id'.
+* chordResultContainer: [String] Optional - HTML container class or id for where to insert chord results. (Do not include CSS dot '.' or hash '#'.) Example: 'my-container-id'.
 ```
 _chorus.populateLists(scaleResultContainer,chordResultContainer);
 ```
