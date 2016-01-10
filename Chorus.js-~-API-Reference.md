@@ -21,7 +21,7 @@ _chorus.init(containerName, config);
 This function calls a search on all Chorus modules.
 
 #### Parameters
-* containerName: [String] Optional - Array of tone ints to search for. Example: [1,3,5].
+* containerName: [String] Optional - Array of [tone ints](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Tones-&-Letters) to search for. Example: [1,3,5].
 ```
 _chorus.search(tones, container, callback);
 ```
