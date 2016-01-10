@@ -9,19 +9,19 @@ This function initializes Chorus.js on the page.  It can be called any number of
 
 #### Parameters
 * containerName: [String] Required - HTML container class or id for where to insert generated HTML. (Do not include CSS dot '.' or hash '#'.) Example: 'my-container-id'.
-* config: [Object] Required - object containing key:value pairs to replace the [default config settings](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Config).
+* config: [Object] Required - object containing key:value pairs to replace the [default config settings](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Config). Example: {layoutInstrument: ['guitar'], chorusDebug:'console'}
 
 ```
 var containerName = 'my-container-name',
-config = {
-      layoutInstrument: ['guitar'],
-      chorusDebug:'console'
-};
+config = ;
 _chorus.init(containerName, config);
 ```
 
 ### Search (All Modules)
-This function call
+This function calls a search on all Chorus modules.
+
+#### Parameters
+* containerName: [String] Optional - Array of tone ints to search for. Example: [1,3,5].
 ```
 _chorus.search(tones, container, callback);
 ```
