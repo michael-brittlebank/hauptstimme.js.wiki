@@ -1,1 +1,52 @@
 ## API Reference
+
+The following are the "recommended" public methods for interacting with the Chorus.js library.  Nearly all methods in Chorus.js are publicly accessible if desired though.
+
+### Init
+
+This function initializes Chorus.js on the page.  It can be called any number of times on a page.
+
+
+#### Parameters
+* containerName - String, HTML container class or id for where to insert generated HTML. (Do not include CSS dot '.' or hash '#'.) Example: 'my-container-id'.
+* config - Object, object containing key:value pairs to replace the [default config settings](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Config).
+
+```
+var containerName = 'my-container-name',
+config = {
+      layoutInstrument: ['guitar'],
+      chorusDebug:'console'
+};
+_chorus.init(containerName, config);
+```
+
+### Search (All Modules)
+```
+_chorus.search(tones, container, callback);
+```
+
+### Search Scales
+```
+_chorus.searchScales(tones, container, callback);
+```
+
+### Search Chords
+```
+_chorus.searchChords(tones, container, callback);
+```
+
+### Apply Results
+```
+_chorus.applyResults(tones, container);
+```
+
+### Populate Lists
+
+This function inserts the data from the latest Chorus search into the containers specified in the parameters
+
+#### Parameters
+* scaleResultContainer - String, HTML container class or id for where to insert scale results. (Do not include CSS dot '.' or hash '#'.) Example: 'my-container-id'.
+* chordResultContainer - String, HTML container class or id for where to insert chord results. (Do not include CSS dot '.' or hash '#'.) Example: 'my-container-id'.
+```
+_chorus.populateLists(scaleResultContainer,chordResultContainer);
+```
