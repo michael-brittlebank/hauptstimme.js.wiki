@@ -69,6 +69,8 @@ Please visit the [wiki](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js)
 
 [Config](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Config)
 
+[Development](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~--Development)
+
 [Events](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~--Events)
 
 [Instruments](https://github.com/mike-stumpf/chorus.js/wiki/Chorus.js-~-Instruments)
