@@ -2,6 +2,8 @@
 
 A JavaScript library for visualizing music theory
 
+[Public API](http://mike-stumpf.github.io/chorus.js)
+
 ## Quickstart
 
 Chorus.JS is built in native JavaScript.  It relies on sending and receiving custom events which can be accessed via native JS
